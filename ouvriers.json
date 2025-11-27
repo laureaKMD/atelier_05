@@ -1,0 +1,18 @@
+[
+  {
+    "machinesUtilisees": [
+      "dg"
+    ],
+    "atelier": "fhk",
+    "outils": [
+      "dgh"
+    ],
+    "nom": "mupemba",
+    "matricule": "23mt",
+    "specialite": "erh",
+    "dureeContratMonths": 45,
+    "salaireHoraire": 5000.0,
+    "salaireMensuel": 1725000.0,
+    "heuresTravail": 345.0
+  }
+]
